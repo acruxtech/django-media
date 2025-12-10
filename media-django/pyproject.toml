@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "media-django"
+version = "0.1.0"
+description = "Django media processing library"
+readme = "README.md"
+dependencies = [
+    "Django",
+    "channels",
+    "media-processor",
+    "djangorestframework",
+]

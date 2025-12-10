@@ -1,0 +1,9 @@
+confluent-kafka
+Django
+djangorestframework
+httpx
+protobuf
+pydantic
+pydantic-settings
+python-dotenv
+redis

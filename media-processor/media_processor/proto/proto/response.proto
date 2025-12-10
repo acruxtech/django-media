@@ -1,0 +1,37 @@
+syntax = "proto3";
+
+package media_response;
+
+message MediaKey {
+  string key = 1;
+  string bucket_name = 2;
+  string file_type = 3;
+  string content_type = 4;
+  int32 content_id = 5;
+  string media_id = 6;
+  string media_type = 7;
+  optional string media_extension = 8;
+}
+
+message MediaResultMeta {
+  MediaKey meta = 1;
+  map<string, string> format_keys = 2;
+}
+
+message MediaResults {
+  repeated MediaResultMeta results = 1;
+}
+
+message FileMetaData {
+    string key = 1;
+    string bucket_name = 2;
+}
+
+message MediaResultErrorMeta{
+  MediaKey meta = 1;
+  string error_text = 2;
+}
+
+message MediaResultsError {
+  repeated MediaResultErrorMeta results = 1;
+}

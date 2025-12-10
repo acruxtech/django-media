@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "media-processor"
+version = "0.1.0"
+description = "Django media processor library"
+readme = "README.md"
+dependencies = [
+    "Django>=3.2",
+    "boto3>=1.28",
+    "Pillow>=9.0",
+    "confluent-kafka>=2.4",
+    "aiokafka>=0.10",
+    "pydantic>=2",
+]

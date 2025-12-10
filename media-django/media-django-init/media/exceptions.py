@@ -1,0 +1,4 @@
+
+
+class MediaObjectNotExists(Exception):
+    pass
